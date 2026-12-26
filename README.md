@@ -45,3 +45,6 @@
 - [ ] Connect booking to a real backend/serial system (current slots are a demo pattern in JS).
 - [ ] Real patient reviews with consent, or remove the section.
 - [ ] Remove DEMO banner/disclaimer only after all sample data is replaced.
+
+## Signature wow moment (masterpiece pass)
+A lub–dub heartbeat ring pulses in sync over the 3D cross. Picking a date/slot (or WhatsApp confirm) stamps **SERIAL CONFIRMED (DEMO)** onto the token card with a teal/gold confetti burst. Magnetic buttons + calm teal cursor glow; reduced-motion keeps the stamp, drops confetti/pulse.
